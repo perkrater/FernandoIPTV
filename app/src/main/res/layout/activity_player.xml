@@ -11,7 +11,7 @@
         android:layout_height="match_parent"
         android:focusable="true"
         app:show_buffering="always"
-        app:controller_autoshow="false" />
+        app:auto_show="false" />
 
     <TextView
         android:id="@+id/channelOverlay"
