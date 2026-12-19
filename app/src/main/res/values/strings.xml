@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fernando IPTV</string>
+    <string name="btn_url">Lista por URL</string>
+    <string name="btn_file">Abrir archivo</string>
+    <string name="btn_reload">Recargar</string>
+    <string name="url_title">URL de la lista M3U</string>
+    <string name="load">Cargar</string>
+    <string name="use_builtin">Usar lista incluida</string>
+    <string name="cancel">Cancelar</string>
+    <string name="loading">Cargando canales…</string>
+    <string name="loaded">%1$d canales cargados</string>
+    <string name="no_channels">La lista no tiene canales válidos.</string>
+    <string name="load_error">No se pudo cargar la lista: %1$s</string>
+    <string name="bad_url">La URL debe empezar por http:// o https://</string>
+    <string name="no_file_picker">Este televisor no tiene explorador de archivos. Usa la opción Lista por URL.</string>
+    <string name="empty_hint">Todavía no hay una lista cargada.\n\nUsa \"Lista por URL\" para escribir el enlace de tu archivo .m3u, o \"Abrir archivo\" si lo copiaste al televisor.</string>
+    <string name="play_error">Este canal no responde en este momento (%1$s).\nUsa flecha arriba o abajo para cambiar de canal.</string>
+    <string name="channel_overlay">%1$d/%2$d  ·  %3$s</string>
+</resources>
