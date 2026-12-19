@@ -1,0 +1,26 @@
+name: Revisar canales
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/check.yml"
+      - ".github/check_channels.py"
+      - "app/src/main/assets/canales.m3u"
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Instalar ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
+      - name: Probar canales
+        run: python3 .github/check_channels.py >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: resultado-canales
+          path: resultado_canales.json
