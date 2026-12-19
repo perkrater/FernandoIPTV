@@ -4,6 +4,9 @@ on:
   push:
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -29,3 +32,12 @@ jobs:
         with:
           name: FernandoIPTV-apk
           path: FernandoIPTV.apk
+
+      - name: Publicar APK en URL fija
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: apk
+          name: Fernando IPTV
+          body: "Descarga directa: https://github.com/perkrater/FernandoIPTV/releases/download/apk/FernandoIPTV.apk"
+          files: FernandoIPTV.apk
+          make_latest: true
